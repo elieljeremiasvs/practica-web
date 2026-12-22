@@ -1,10 +1,50 @@
+/* Carga de fuentes propias*/
+
+@font-face {
+    font-family: "Montserrat";
+    src: url(Recursos/Fuentes/Montserrat-Light.ttf) format("truetype");
+    font-weight: 100;
+}
+@font-face {
+    font-family: "Montserrat";
+    src: url(Recursos/Fuentes/Montserrat-LightItalic.ttf) format("truetype");
+    font-weight: 100;
+    font-style: italic
+}
+
+@font-face {
+    font-family: "Montserrat";
+    src: url(Recursos/Fuentes/Montserrat-Medium.ttf) format("truetype");
+    font-weight: 400;
+}
+@font-face {
+    font-family: "Montserrat";
+    src: url(Recursos/Fuentes/Montserrat-MediumItalic.ttf) format("truetype");
+    font-weight: 400;
+    font-style: italic
+}
+
+@font-face {
+    font-family: "Montserrat";
+    src: url(Recursos/Fuentes/Montserrat-ExtraBold.ttf) format("truetype");
+    font-weight: 700;
+}
+@font-face {
+    font-family: "Montserrat";
+    src: url(Recursos/Fuentes/Montserrat-ExtraBoldItalic.ttf) format("truetype");
+    font-weight: 700;
+    font-style: italic
+}
+
+/* Ajuste de propiedades */
+
 * {
     box-sizing: border-box;
 }
 
 body {
     color: rgb(22, 32, 101);
-    font-family: sans-serif;
+    font-family: Montserrat
 }
 
 h1 {
