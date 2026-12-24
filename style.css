@@ -40,6 +40,8 @@
 
 * {
     box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
 html {
@@ -61,6 +63,7 @@ h1 {
     font-weight: 900;
     color: rgb(197, 202, 236);
     text-align: center;
+    margin-bottom: 1em;
 }
 
 h2 {
@@ -76,6 +79,8 @@ p {
 
 .tarjeta-inicial {
 
+    max-width: 55vw;
+
     color: rgb(152, 160, 209);
 
     font-weight: 100;
@@ -87,14 +92,26 @@ p {
 
     background-color: #212830;
 
-    padding: 2rem;
+    padding: 3rem;
 
-    margin: 60px;
+    margin: auto;
     margin-top: 100px;
 
     box-shadow: 0 0 60px #333;
 }
 
 .borde-punteado {
-    border: 3px dashed
+    border: 3px dashed;
+    max-width: 75vw;
+}
+
+.bold-h2 {
+    font-weight: 500;
+}
+
+fieldset {
+    border-color: rgb(152, 160, 209);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px;
 }
