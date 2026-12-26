@@ -74,6 +74,8 @@ h2 {
 }
 
 p {
+    color: rgb(197, 202, 230);
+    /* Como los dos tienen la misma prioridad se decide por cascada, osea en que orden se encuentra en el archivo de estilo. */
     text-align: left;
 }
 
